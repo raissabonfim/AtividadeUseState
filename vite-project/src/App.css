@@ -1,0 +1,39 @@
+.container {
+  display: flex;
+  gap: 40px;
+  text-align: center;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  margin-bottom: 5px;
+}
+
+p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn.like {
+  background-color: #4caf50; /* verde */
+  color: white;
+}
+
+.btn.dislike {
+  background-color: #f44336; /* vermelho */
+  color: white;
+}
